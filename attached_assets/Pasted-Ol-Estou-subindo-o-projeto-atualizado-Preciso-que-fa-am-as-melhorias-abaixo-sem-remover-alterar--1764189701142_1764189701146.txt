@@ -1,0 +1,138 @@
+Olá! Estou subindo o projeto atualizado.
+Preciso que façam as melhorias abaixo sem remover, alterar ou desfazer nenhuma função que já está funcionando.
+O objetivo é somente melhorar, corrigir e atualizar, sem gerar regressões ou novos bugs.
+
+✅ CALENDÁRIO
+
+O calendário está incorreto: a data 26/11 aparece como segunda-feira, mas é quarta-feira.
+Preciso:
+
+Corrigir totalmente o cálculo dos dias da semana.
+
+Redimensionar o calendário: os dias estão pequenos e a coluna de sábado aparece vazia.
+
+Abaixo do calendário deve existir a seção “Eventos”, mostrando os eventos do dia selecionado, com opção de editar e apagar, no mesmo estilo das anotações.
+
+Ao criar evento, devem aparecer quatro opções: Leitura, Devocional, Oração e Evento.
+
+A “Sugestão de Leitura” deve mostrar um capítulo aleatório diferente a cada dia.
+
+Os tópicos “Dias consecutivos” e “Total de dias” devem ficar no final da aba, com um título explicativo, por exemplo:
+“Seu progresso espiritual”
+Com uma frase curta explicando a função.
+
+✅ HINÁRIO
+
+A aba do Hinário estava travando; agora abre, mas muito lenta. Preciso:
+
+Melhorar totalmente a performance; a navegação está com bastante lag.
+
+Alterar a organização dos hinos para deixar a leitura visualmente bonita.
+
+O Coro deve aparecer entre a 1ª e a 2ª estrofe, sem numeração duplicada.
+
+A função de Favoritos e Recentes está perfeita — não mexer.
+
+Remover o botão flutuante de “música de fundo”.
+
+No lugar dele, colocar no topo:
+“Fundo para Oração”
+Abaixo do título “Hinário”, antes do texto “Harpa Cristã – 640 hinos”.
+
+Ao clicar nesta opção, deve abrir uma nova tela com 5 fundos:
+
+Cada fundo deve ter play/pause.
+
+O áudio deve tocar em loop infinito, só parando quando o usuário pausar.
+
+A aba deve ser leve e rápida.
+
+✅ BÍBLIA
+
+Na tela principal da Bíblia está tudo certo.
+
+Ao clicar em um livro, não deve aparecer a seleção de capítulos.
+
+O livro escolhido deve abrir diretamente no capítulo 1.
+
+Dentro do livro, onde aparece “Mateus 21 (seta)”, ao clicar deve abrir um popup chamado “Selecionar Capítulo” e ali sim deve aparecer a lista de capítulos.
+
+A opção “Alterar tradução” deve ficar com texto preto no modo padrão (nos outros modos permanece como está).
+
+A função de marcar versos está ok, mas precisa ter também a opção de desmarcar.
+
+Versos salvos manualmente devem aparecer na aba Anotações → Versos (hoje não está funcionando).
+
+✅ DEVOÇÃO DO DIA / VERSO DO DIA
+
+O coração para favoritar está funcionando e deve continuar exatamente como está.
+Não alterar nada dessas funções.
+
+✅ HOMEPAGE / TELA DE INÍCIO (SPLASH)
+
+Ao entrar no app, na tela inicial (splash/launcher) deve aparecer a logo do app (ícone) e o nome do app em tamanho maior, antes de carregar a tela principal.
+
+Remover quaisquer códigos de cor visíveis na tela inicial — atualmente aparecem os códigos #A78BFA e #8B5CF6 no canto superior/interior; esses textos não devem aparecer para o usuário.
+
+A imagem/tela inicial deve ficar limpa, profissional e centralizada (logo + nome).
+
+✅ CONFIGURAÇÕES
+
+No rodapé, renomear “Configurações” para “Conf.”
+
+Na tela de Configurações:
+
+O tópico Enviar Feedback deve ficar abaixo do container de Alarmes.
+
+Abaixo dele, colocar as Redes Sociais.
+
+E no final deixar o texto já existente: “Que Deus continue... você não caminha sozinho!”.
+
+Sobre os temas:
+
+O tema amarelo ou rosa não deve deixar o app inteiro amarelo/rosa.
+
+Somente elementos como ícones, títulos e alguns botões devem mudar de cor.
+
+O modo padrão deve usar azul no lugar do roxo que aparece hoje.
+
+No modo escuro, tudo deve ficar branco ou azul, nunca roxo.
+
+A troca de tema está lenta — precisa ficar instantânea e suave.
+
+Na aba Bíblia, quando o modo escuro está ativado, o nome do app no topo fica preto; deve ficar branco (somente na Bíblia; nas outras abas já está correto).
+
+✅ ALARMES
+
+A maior parte das funções ainda não funciona. Preciso:
+
+Substituir o campo de horário atual.
+
+Hoje só funciona digitando inclusive os dois pontos “:”.
+
+Deve ter um seletor de horário verdadeiro (time picker).
+
+Os 5 sons não estão tocando — corrigir para funcionar play/preview.
+
+O alarme não toca na hora configurada — corrigir som e notificação.
+
+O botão “Salvar” aparece cortado; deve se ajustar à tela.
+
+Após salvar, a tela deve fechar automaticamente.
+
+Evitar salvar múltiplos alarmes por engano (hoje salva vários).
+
+A opção “Ativar somente amanhã” deve sempre tocar no dia seguinte na hora escolhida.
+
+Incluir ícone de configurações no alarme para selecionar o tipo de som.
+
+✅ NOTIFICAÇÕES INTELIGENTES
+
+As notificações personalizadas precisam usar o nome do usuário configurado no app.
+Exemplo:
+“Carlos, chegou o momento do seu devocional.”
+
+🔚 IMPORTANTE
+
+Não remover, não alterar e não substituir funcionalidades que já estão funcionando perfeitamente.
+Apenas corrigir o que foi pedido acima e melhorar o que ainda está incompleto

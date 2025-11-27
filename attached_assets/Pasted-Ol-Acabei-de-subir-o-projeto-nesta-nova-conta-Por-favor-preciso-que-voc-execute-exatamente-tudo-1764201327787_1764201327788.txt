@@ -1,0 +1,336 @@
+Olá!
+Acabei de subir o projeto nesta nova conta.
+Por favor, preciso que você execute exatamente tudo o que está descrito abaixo.
+
+⚠️ Regras importantes
+
+NÃO remover nenhuma funcionalidade existente.
+
+NÃO retroceder nada que já funciona.
+
+NÃO alterar Favoritos, Recentes, Perfil ou qualquer função que já está certa.
+
+Apenas corrigir, otimizar e completar o que está aqui.
+
+Se houver múltiplas formas de resolver algo, escolha a que der melhor desempenho.
+
+Ao finalizar, retorne o código revisado, limpo e 100% funcional.
+
+Abaixo está a solicitação completa:
+
+🚀 SOLICITAÇÃO COMPLETA — CORREÇÕES, OTIMIZAÇÕES E MELHORIAS DO APP (DETALHADO)
+🔴 IMPORTANTE:
+
+Não remover nenhuma funcionalidade que já está funcionando.
+
+Não retroceder nada.
+
+Apenas corrigir, otimizar e completar o que está descrito aqui.
+
+🚀 1. DESEMPENHO — OTIMIZAÇÃO CRÍTICA (PRIORIDADE MÁXIMA)
+❗ Problemas atuais
+
+Aba Bíblia abre com lag.
+
+Aba Hinário leva 4–6 segundos para abrir.
+
+Às vezes a aba Hinário nem abre de primeira.
+
+Alguns hinos não abrem quando clicados.
+
+Após navegar um tempo, fica rápido → problema de carregamento inicial.
+
+Hinário pesa muito ao carregar texto.
+
+🎯 Objetivo
+
+Transformar a navegação em instantânea, desde o primeiro clique:
+
+Bíblia abre sem lag.
+
+Hinário abre na hora.
+
+Hinos abrem instantaneamente.
+
+Troca de abas sem travamentos.
+
+🔧 Ações técnicas necessárias
+
+A aplicação das técnicas fica a critério de vocês, mas o resultado deve ser o desempenho solicitado.
+
+Implementar lazy loading real nas telas.
+
+Cachear textos da Bíblia e Hinário para abertura instantânea.
+
+Carregar textos grandes assíncronos sem travar UI.
+
+Remover operações pesadas do carregamento inicial.
+
+Carregar partes pesadas em background.
+
+Usar memoização para evitar renderizações desnecessárias.
+
+Persistir conteúdo localmente para evitar parsing lento.
+
+🎵 2. HINÁRIO — CORREÇÕES E MELHORIAS COMPLETAS
+❗ Problemas atuais
+
+Aba Hinário muito lenta.
+
+Às vezes não abre.
+
+Alguns hinos não abrem.
+
+Estruturas de texto bagunçadas.
+
+Função “Fundo de Oração” incompleta.
+
+🎯 Objetivo
+
+Aba e hinos:
+
+Leves
+
+Instantâneos
+
+100% funcionais
+
+Sem bugs
+
+🔧 Correções necessárias
+✔️ 1. Lentidão
+
+Hinário deve abrir instantaneamente.
+
+Lista deve iniciar leve.
+
+Hinos devem abrir sem delay.
+
+✔️ 2. Hinos não abrem
+
+TODOS os hinos devem abrir ao toque.
+
+Sem tela travada, sem fechar app.
+
+✔️ 3. CORO — comportamento correto
+
+O coro deve aparecer sempre assim:
+
+Estrofe 1
+
+[CORO]
+
+Estrofe 2
+
+Estrofe 3…
+
+Nunca em outro lugar.
+
+✔️ 4. “Fundo de Oração” — IMPLEMENTAÇÃO COMPLETA
+
+Como deve funcionar:
+
+Botão no topo (já existe).
+
+Ao clicar → abrir nova ABA/TELA.
+
+Nessa tela: 5 opções de fundo musical.
+
+Cada música deve ter:
+
+▶ Play
+
+⏸ Pause
+
+🔁 Loop infinito
+
+Loop funciona até o usuário pausar.
+
+Tela visualmente bonita, leve e responsiva.
+
+✔️ 5. Favoritos e Recentes
+
+Não alterar nada. Continua como está.
+
+📖 3. BÍBLIA — CORREÇÕES ESSENCIAIS
+❗ Problemas atuais
+
+Popup de capítulo dentro da leitura vazio.
+
+Ao clicar num livro, pede capítulos → quero remover isso.
+
+Falta botão de "Remover marcação".
+
+Alguns versos marcados não aparecem em Anotações.
+
+🔧 Correções
+✔️ 1. Abrir livro direto no capítulo 1
+
+Ao clicar:
+
+Gênesis
+
+Salmos
+
+Mateus
+
+Etc…
+
+➡️ Abrir direto no capítulo 1 SEM popup.
+
+✔️ 2. Popup “Selecionar capítulo”
+
+No topo aparece:
+
+Mateus 1 ⌄
+
+Ao tocar:
+
+➡️ Abrir popup profissional com TODOS os capítulos.
+
+Hoje está vazio → corrigir.
+
+✔️ 3. “Remover marcação”
+
+No seletor de cor deve existir:
+
+➡️ “Remover marcação”
+
+O verso volta ao normal.
+
+⚙️ 4. CONFIGURAÇÕES — VISUAL + TEMA
+✔️ 1. Foto de perfil (layout)
+
+Novo layout:
+
+Foto alinhada à esquerda
+
+À direita:
+
+Nome do usuário
+
+Ícone de trocar foto
+
+Abaixo:
+“Membro desde (dia) de (mês) de (ano)”
+
+✔️ 2. Sistema de Temas — NOVO
+
+Criar um container:
+
+→ Temas
+
+À direita:
+
+→ Tema atual
+
+Ao clicar:
+
+➡️ Abrir popup elegante listando TODOS os temas.
+
+Ao selecionar:
+
+➡️ Tema muda instantaneamente.
+
+✔️ 3. Caixa de Feedback
+
+Reduzir altura visual da caixa.
+
+Deixar mais harmônico com a tela.
+
+⏰ 5. ALARMES — CORREÇÕES COMPLETAS
+❗ Problemas atuais
+
+Botões cortados na criação do alarme.
+
+Tela não fecha após salvar.
+
+Sons falham às vezes.
+
+Time Picker confuso.
+
+🔧 Correções
+✔️ 1. Botões cortados
+
+Subir a área da criação para os botões ficarem totalmente visíveis.
+
+✔️ 2. Fechar ao salvar
+
+Ao tocar Salvar:
+
+➡️ Fechar tela automaticamente.
+
+✔️ 3. Sons e notificações
+
+Alarmes sempre disparando corretamente.
+
+Prévia de som funcionando.
+
+Notificações funcionando.
+
+Lembretes funcionando.
+
+✔️ 4. Time Picker
+
+Não exigir digitação manual dos “:”.
+
+Mais intuitivo.
+
+Totalmente funcional.
+
+📅 6. CALENDÁRIO — TÍTULO + NOVA LÓGICA
+✔️ 1. Adicionar título
+
+Na aba Calendário, mostrar no topo:
+
+➡️ Calendário
+
+Com o mesmo estilo dos outros títulos.
+
+✔️ 2. Remover “Eventos de Hoje”
+
+Excluir completamente.
+
+✔️ 3. Implementar “Próximos Eventos”
+
+Lista deve mostrar:
+
+Eventos futuros
+
+Eventos do mês
+
+Eventos dos próximos dias
+
+Organizados assim:
+
+➡️ Eventos mais próximos primeiro
+
+Cada evento mostra:
+
+Data
+
+Nome
+
+Descrição (se tiver)
+
+Se não tiver eventos:
+
+Mostrar:
+
+➡️ “Nenhum evento programado para os próximos dias.”
+
+Scroll leve e fluido.
+
+🔒 7. REGRAS FINAIS E IMPORTANTES
+
+❌ Não remover funcionalidades existentes.
+
+❌ Não quebrar nada que já funciona.
+
+✔️ Apenas corrigir, otimizar e completar o que está aqui.
+
+✔️ Testar o app inteiro antes de finalizar.
+
+✔️ Melhorar desempenho geral do app.
+
+✔️ Retornar o código funcionando, com tudo implementado.

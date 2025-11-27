@@ -1,0 +1,254 @@
+IMPORTANTE – INSTRUÇÃO GERAL (NÃO ALTERAR FUNCIONALIDADES QUE JÁ FUNCIONAM)
+
+Por favor, realizar todas as atualizações abaixo sem desfazer funcionalidades já concluídas, sem causar regressões e mantendo tudo que já está funcionando.
+O objetivo é melhorar, atualizar e aperfeiçoar o projeto, mantendo sua estrutura atual e a coerência do app.
+
+✅ 1. Aba Início – Favoritos do Verso do Dia
+Problema:
+
+O botão de favoritar o verso do dia funciona, mas o verso favorito não aparece na aba Anotações > Versos.
+
+Correção:
+
+Garantir que o verso marcado como favorito seja salvo corretamente no armazenamento e exibido na aba Anotações → Versos.
+
+✅ 2. Aba Devocional – Adicionar aos Favoritos
+Ajustes:
+
+Inserir um ícone de coração no devocional do dia.
+
+Ao favoritar o devocional, ele deve aparecer em Notificações → Devocionais Favoritos (ou similar).
+
+✅ 3. Aba Bíblia – Melhorias e Correções
+3.1. Seleção de Tradução
+
+Exibir o título “Bíblia Sagrada” com a tradução atual.
+
+Adicionar botão “Alterar tradução”.
+
+A tradução escolhida deve persistir.
+
+3.2. Lista de Capítulos
+
+Ao selecionar um livro ➜ abrir a listagem dos capítulos.
+Correção: atualmente a lista não aparece.
+
+3.3. Marcação de Versos
+
+O sistema atual funciona, porém precisa de melhorias:
+
+Incluir botão de “Desmarcar” (remover marcação).
+
+Mantém as marcações ao sair do app (já funciona).
+
+Ao salvar um verso ➜ deve aparecer em Anotações > Versos (atualmente não aparece).
+
+✅ 4. Aba Hinário – Otimização e Melhorias
+Problemas atuais:
+
+A aba está lenta para abrir.
+
+Navegação dentro do hinário tem lag.
+
+Melhorias:
+
+Otimizar carregamento para deixar rápido e leve.
+
+Ao abrir um hino:
+
+Estrutura correta:
+
+1. Primeira estrofe
+
+Coro
+
+2., 3., 4…. demais estrofes
+
+Organizar visualmente de forma bonita.
+
+Remover botão “música de fundo”.
+
+Criar nova opção chamada “Fundo para Oração” abaixo do título Hinário.
+
+Ao abrir "Fundo para Oração":
+
+Exibir 5 fundos sonoros.
+
+Cada um com play/pause, em loop até o usuário pausar.
+
+Tela deve ser leve e rápida.
+
+✅ 5. Aba Anotações – Ajustes
+Mudanças:
+
+Remover o tópico “Todas”.
+
+Manter apenas:
+
+Pessoais
+
+Versos
+
+Devocionais
+
+Ordem correta:
+
+Pessoais
+
+Versos
+
+Devocionais
+
+✅ 6. Aba Calendário – Correções e Melhorias
+Problemas:
+
+Dias da semana estão incorretos (ex: 26/11 aparece como segunda, mas é quarta).
+
+Layout do calendário está pequeno e desalinhado.
+
+Última coluna (sábado) está em branco.
+
+Correções:
+
+Consertar cálculo de dias corretamente.
+
+Redimensionar calendário:
+
+Dias maiores
+
+Grid completo de domingo a sábado
+
+Visual limpo e organizado.
+
+Eventos:
+
+Abaixo do calendário deve aparecer:
+
+Título: “Eventos”
+
+Listagem dos eventos criados para o dia selecionado
+
+Com opções de Editar e Apagar
+
+Tela de criar evento:
+
+Deve ter 4 opções:
+
+Leitura
+
+Devocional
+
+Oração
+
+Evento (novo)
+
+Sugestão de leitura:
+
+Gerar automaticamente um capítulo aleatório diariamente.
+
+Reorganização do topo da aba:
+
+“Dias consecutivos” e “Total de dias” ➜ mover para o final da aba.
+
+Adicionar título como:
+“Seu progresso espiritual:” ou similar.
+
+✅ 7. Aba Configurações – Temas e Estética
+Problemas:
+
+Tema amarelo e rosa deixam quase tudo na mesma cor.
+
+Modo padrão tem elementos roxos (trocar por azul).
+
+Modo escuro ainda tem roxo em alguns textos.
+
+Título do app na aba Bíblia fica preto no modo escuro (deve ser branco).
+
+Correções:
+
+Temas devem mudar apenas:
+
+Cores de ícones
+
+Destaques
+
+Botões principais
+
+Manter harmonia visual (não deixar tudo amarelo/rosa).
+
+Tema padrão ➜ substituir roxo por azul.
+
+Modo escuro:
+
+Textos brancos
+
+Destaques: azul suave
+
+Nada em roxo.
+
+Transição entre temas está lenta ➜ otimizar mudança de tema.
+
+Ajuste de layout:
+
+Em “Configurações”, mover o container “Enviar Feedback” para abaixo da mensagem final:
+“Que Deus continue... você não caminha sozinho!”
+
+✅ 8. Aba Alarmes – Correções Completas
+Problemas atuais:
+
+Interface de selecionar horas não é intuitiva (precisa digitar com “:”).
+
+Sons não tocam.
+
+Alarmes não tocam nem notificam.
+
+Botão salvar está cortado.
+
+Após salvar, a tela de criar alarme não fecha.
+
+Criando duplicados sem querer.
+
+“Ativar somente amanhã” não funciona corretamente.
+
+Falta ícone de configurações para escolher o som.
+
+Correções:
+
+Substituir entrada manual de tempo por seletor de horas moderno (tipo relógio).
+
+Garantir que os 5 sons funcionem (pré-visualização).
+
+Alarmes devem notificar corretamente com:
+
+som
+
+notificação local
+
+disparo mesmo com o app fechado
+
+Ajustar layout do botão Salvar.
+
+Após salvar ➜ fechar a tela.
+
+Evitar duplicações involuntárias.
+
+“Ativar somente amanhã” deve funcionar sempre.
+
+Adicionar ícone/configuração para escolher:
+
+som
+
+vibração
+
+repetição
+
+✅ 9. Notificações Inteligentes
+
+As mensagens personalizadas usando o nome da pessoa precisam aparecer corretamente nas notificações e lembretes.
+
+Garantir que notificações de devocional, verso, progresso espiritual etc. funcionem.
+
+✅ IMPORTANTE – FINAL
+
+Nenhuma funcionalidade atual deve ser removida.
+Apenas corrigir, melhorar e otimizar, mantendo a identidade e estrutura já feita.
